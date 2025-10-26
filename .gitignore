@@ -1,0 +1,12 @@
+# Ignore environment and sensitive data
+.env
+__pycache__/
+venv/
+*.pyc
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Windows junk
+Thumbs.db
